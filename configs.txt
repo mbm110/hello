@@ -1,0 +1,3 @@
+# MSN-GUARD config list.
+# One config link per entry. Entries are separated by one or more blank lines.
+# Lines starting with # are ignored. Add links below.
